@@ -14,7 +14,7 @@ source:
 build:
   skip:
     - win  # r-terra is not available for win-64 with current r-base
-  number: 0
+  number: 1
   script: 
   - cp $PREFIX/lib/R/share/licenses/GPL-3 LICENSE
   - R CMD INSTALL --build .
